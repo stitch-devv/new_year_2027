@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>Happy New Year 2027</title>
+    <meta name="claude:search"
+        content="A full-screen animated pixel-art New Year greeting card. A snowman, a girl and a boy follow a winding reddish path through a moonlit snowy mountain valley, open a tangerine with six wishes, watch fireworks, read a letter from a mailbox and eat pomegranate seeds. Falling snow overlays everything.">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap">
+    <link rel="stylesheet" href="new-year-card.css">
+</head>
+<body>
+    <div id="stage">
+        <div id="world"><canvas id="bg" class="f"></canvas><canvas id="pe" class="f"></canvas><canvas id="pc"
+                class="f"></canvas><canvas id="pl" class="f"></canvas>
+            <div id="chars">
+                <div id="lk"></div>
+            </div>
+        </div>
+        <canvas id="fw"></canvas>
+    </div>
+    <div id="ui">
+        <div id="msg" class="t"></div>
+        <div id="wish" class="t"></div>
+        <div id="ttl" class="t"></div>
+        <div id="fruit"></div>
+        <div id="letter" class="paper"></div>
+        <div id="card2" class="paper">
+            <div id="tb"><i></i></div>
+            <div id="c2t"></div>
+            <div id="pom"></div>
+        </div>
+        <div id="bw"><button id="btn" class="btn"></button></div>
+    </div>
+    <canvas id="snow"></canvas>
+    <script src="new-year-card.js"></script>
+</body>
+</html>
